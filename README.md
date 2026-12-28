@@ -1,2 +1,3 @@
-# review-lens-demo
-Demo repository with intentional bugs for Review Lens AI code review classification verification
+# Review Lens Demo
+
+Demo repository with intentional bugs for verifying Review Lens AI code review classification.
